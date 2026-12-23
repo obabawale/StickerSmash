@@ -1,3 +1,4 @@
+import Button from "@/components/button";
 import ImageViewer from "@/components/image-viewer";
 import { Platform, StyleSheet, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -9,6 +10,17 @@ export default function Index() {
     <SafeAreaView style={styles.container}>
       <View style={styles.imageContainer}>
         <ImageViewer imgSource={PlaceholderImage} />
+      </View>
+      <View style={styles.footerContainer}>
+        <Button
+          label="Choose a photo"
+          theme='primary'
+          onPress={() => alert("You pressed a button.")}
+        />
+        <Button
+          label="Use this photo"
+          onPress={() => alert("You pressed a button.")}
+        />
       </View>
     </SafeAreaView>
   );
@@ -28,5 +40,9 @@ const styles = StyleSheet.create({
     width: 320,
     height: 440,
     borderRadius: 18,
+  },
+  footerContainer: {
+    flex: 1 / 3,
+    alignItems: "center",
   },
 });
