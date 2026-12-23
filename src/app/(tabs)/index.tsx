@@ -1,4 +1,4 @@
-import { Image } from "expo-image";
+import ImageViewer from "@/components/image-viewer";
 import { Platform, StyleSheet, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
@@ -8,7 +8,7 @@ export default function Index() {
   return (
     <SafeAreaView style={styles.container}>
       <View style={styles.imageContainer}>
-        <Image source={PlaceholderImage} style={styles.image} />
+        <ImageViewer imgSource={PlaceholderImage} />
       </View>
     </SafeAreaView>
   );
@@ -19,7 +19,6 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: "#25292e",
     alignItems: "center",
-    // justifyContent: "center",
   },
   imageContainer: {
     flex: 1,
